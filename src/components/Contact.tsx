@@ -68,7 +68,7 @@ function Contact() {
       <div className="items-container">
         <div className="contact_wrapper">
           <h1>Contact Me</h1>
-          <p>Got a project waiting to be realized? Let's collaborate and make it happen!</p>
+          <p>Questions? Want to collaborate? Send me an email and I'll get back to you as soon as possible!</p>
           <Box
             component="form"
             noValidate
