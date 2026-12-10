@@ -25,6 +25,11 @@ function Timeline() {
             <p>
               Game Studies, Game Theory, Game Development, Gender Studies, Game Jams
             </p>
+            <div className="timeline-link">
+              <a href="https://www.aau.at/en/studien/master-game-studies-and-engineering/" target="_blank" rel="noopener noreferrer">
+                Learn more →
+              </a>
+            </div>
           </VerticalTimelineElement>
           <VerticalTimelineElement
             className="vertical-timeline-element--work"
@@ -37,6 +42,11 @@ function Timeline() {
             <p>
               Game Development, Game Design, VR Development
             </p>
+            <div className="timeline-link">
+              <a href="https://raven-zaventem.be/" target="_blank" rel="noopener noreferrer">
+                Learn more →
+              </a>
+            </div>
           </VerticalTimelineElement>
           <VerticalTimelineElement
             className="vertical-timeline-element--work"
@@ -49,6 +59,11 @@ function Timeline() {
             <p>
               Game Development, Game Design, VR Development
             </p>
+            <div className="timeline-link">
+              <a href="https://raven-zaventem.be/" target="_blank" rel="noopener noreferrer">
+                Learn more →
+              </a>
+            </div>
           </VerticalTimelineElement>
           <VerticalTimelineElement
             className="vertical-timeline-element--work"

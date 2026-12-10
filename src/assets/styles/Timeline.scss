@@ -36,3 +36,31 @@
         color: rgb(39, 40, 34);
     }
 }
+
+.timeline-link {
+    text-align: right;
+    margin-top: 0.5rem;
+}
+
+.timeline-link a {
+    color: #5000ca;
+}
+
+@media screen and (max-width: 1170px) {
+    .vertical-timeline-element .vertical-timeline-element-date {
+        color: rgb(39, 40, 34);
+    }
+
+    .vertical-timeline-element-content {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .vertical-timeline-element-date {
+        order: 1;
+    }
+
+    .timeline-link {
+        order: 2;
+    }
+}
