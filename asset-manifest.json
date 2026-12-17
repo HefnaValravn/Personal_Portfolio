@@ -1,28 +1,28 @@
 {
   "files": {
     "main.css": "/Personal_Portfolio/static/css/main.43b39ac1.css",
-    "main.js": "/Personal_Portfolio/static/js/main.f857f37f.js",
+    "main.js": "/Personal_Portfolio/static/js/main.330a1aa1.js",
     "static/js/453.b2e73212.chunk.js": "/Personal_Portfolio/static/js/453.b2e73212.chunk.js",
     "static/media/mock10.png": "/Personal_Portfolio/static/media/mock10.2d05b02ba569a430a255.png",
     "static/media/mock09.png": "/Personal_Portfolio/static/media/mock09.e18677ccfc932e52d754.png",
     "static/media/mock08.png": "/Personal_Portfolio/static/media/mock08.13f46873fdbd382f4b76.png",
     "static/media/mock04.png": "/Personal_Portfolio/static/media/mock04.f7b5679efade992a078c.png",
+    "static/media/mock01.png": "/Personal_Portfolio/static/media/mock01.a2e6443f8444221d1828.png",
     "static/media/bg-light.png": "/Personal_Portfolio/static/media/bg-light.bac0efb485244a522981.png",
     "static/media/mock07.png": "/Personal_Portfolio/static/media/mock07.3f1110f482232b33c6a2.png",
     "static/media/mock05.png": "/Personal_Portfolio/static/media/mock05.4faafa70d200d1519a34.png",
     "static/media/mock06.png": "/Personal_Portfolio/static/media/mock06.ea816617e0d0fa0f63ca.png",
     "static/media/bg-dark.png": "/Personal_Portfolio/static/media/bg-dark.f420c6b8458af72de935.png",
-    "static/media/mock01.png": "/Personal_Portfolio/static/media/mock01.61bd486a54bf6e17ee5a.png",
     "static/media/pfp.jpg": "/Personal_Portfolio/static/media/pfp.7491591dd676120065e9.jpg",
     "static/media/mock02.png": "/Personal_Portfolio/static/media/mock02.bced48ae9cdda3acf1a3.png",
     "static/media/mock03.png": "/Personal_Portfolio/static/media/mock03.a4600719e0b5d2a3155b.png",
     "index.html": "/Personal_Portfolio/index.html",
     "main.43b39ac1.css.map": "/Personal_Portfolio/static/css/main.43b39ac1.css.map",
-    "main.f857f37f.js.map": "/Personal_Portfolio/static/js/main.f857f37f.js.map",
+    "main.330a1aa1.js.map": "/Personal_Portfolio/static/js/main.330a1aa1.js.map",
     "453.b2e73212.chunk.js.map": "/Personal_Portfolio/static/js/453.b2e73212.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.43b39ac1.css",
-    "static/js/main.f857f37f.js"
+    "static/js/main.330a1aa1.js"
   ]
 }
